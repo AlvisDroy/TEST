@@ -31,6 +31,12 @@
     },
     {
       "domain_suffix": [
+          "muse.ai", 
+          "meta.ai", 
+          "meta.com", 
+          "facebook.com", 
+          "facebook.net", 
+          "fbcdn.net",
           ".ip.sb",
           ".ip-api.com"
         ]
